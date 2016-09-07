@@ -2,8 +2,8 @@
 
 
 2. The ball specifications are:
-* It has to be spherical
-* It has to be made of leather or other suitable material
+* * It has to be spherical
+* * It has to be made of leather or other suitable material
 * It has to be of a circumference of not more than 70cm (28ins) and not less than 68cm (27ins)
 * It cannot be more than 450g (16oz) in weight and not less than 410g (14oz) at the start of the match
 * It has to be of a pressure equal to 0.6–1.1 atmosphere (600 - 1100g/cm2) at sea level (8.5lbs/sqin – 15.6 lbs/sqin) 
