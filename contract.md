@@ -147,81 +147,13 @@ described by “client” under guidance of “guide”. the environment where t
 project takes place, but is not limited to, is within the school “fontys
 hogescholen eindhoven”. to successfully complete this project, tasks are divided
 equally among “the group”. Most of these tasks are assigned during the meetings
-that will take place once a week. Some tasks are assigned over a longer period
-of time. These are discussed hereafter.</p>
+that will take place once a week.</p>
 
-<h2>Project leader</h2>
-
-<p class=MsoNormal>The task of the project leader is to keep the flow of “the
-project” going. Subtasks contain but are not limited to:</p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Holding people responsible if they don’t complete their work (in
-time).</p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Writing an agenda for each meeting.</p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Leading the meetings.</p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Maintaining order in the documents on getup and drobox.</p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Keeping track of the penalty system described later in this
-document.</p>
-
-<p class=MsoNormal>The task of “project leader” has been assigned to “Wout
-Kanters”.</p>
-
-<h2>Material manager</h2>
-
-<p class=MsoNormal>The task of the material manager is to manage all incoming
-and outgoing materials of the project. Subtasks contain but are not limited to:</p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Managing the material storage.</p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Ordering materials.</p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Material distribution.</p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Managing tools.</p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Holding the project card.</p>
-
-<p class=MsoNormal>The task of material manager has been assigned to “Daan
-Widlak”</p>
-
-<h2>Notulist</h2>
-
-<p class=MsoNormal>The task of notulist is to take notes of the meetings and to
-add them to GitHub on the notulen page.</p>
-
-<p class=MsoNormal>The task of notulist will rotate through the group according
-to a sequel made by project leader. Project leader is excused from being
-notulist due to other duty’s during the meeting.</p>
-
-<span style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
-clear=all style='page-break-before:always'>
-</span>
-
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal>The task of “project leader” has been assigned to <u>“Wout
+Kanters”</u>. The task of material manager has been assigned to <u>“Daan
+Widlak”</u>. The task of notulist will rotate through the group according to a sequel
+made by project leader. Project leader is excused from being notulist due to
+other duty’s during the meeting.</p>
 
 <h2>Attendance</h2>
 
@@ -243,28 +175,6 @@ assignment. If member notices they cannot complete the task in time they will
 have to notify “the group” two days before the deadline. failing to notify or
 deliver will result in a penalty point. (Penalty points are described later in
 this document.)</p>
-
-<h2>Communication</h2>
-
-<p class=MsoNormal>All communication is done through GitHub or WhatsApp. If you
-have a note for a specific task this can be written in the task board comments
-of GitHub. All other communication including deadline delay requests and
-assistance requests will be done over WhatsApp. </p>
-
-<h2>GitHub</h2>
-
-<p class=MsoNormal>Each group member is personally responsible for moving their
-task across the issue board. A new task will be in the “new issues” column. If
-a task has been started it should moved to the “in progress” column when the
-task is partially finished it should be moved to the “in progress 50%” column.
-When a review or help is needed the task should move to the “review/qa” column.
-Including comments as of what should be reviewed or what the question is. Tasks
-can only be placed in the “done” column after other members reviewed the task.</p>
-
-<h2>Dropbox</h2>
-
-<p class=MsoNormal>Dropbox is mainly for documents that cannot be placed on GitHub
-like solid works drawings, pdfs or movies.</p>
 
 <h2>Penalty system</h2>
 
