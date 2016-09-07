@@ -143,9 +143,9 @@ februari 2017.</p>
 <p class=MsoNoSpacing>&nbsp;</p>
 
 <p class=MsoNormal>The task of “the group” is to work on “the project” as
-described by “client” under guidance of “guide”. the enviroment where the
+described by “client” under guidance of “guide”. the environment where the
 project takes place, but is not limited to, is within the school “fontys
-hogescholen eindhoven”. to succesfully complete this project, tasks are devided
+hogescholen eindhoven”. to successfully complete this project, tasks are divided
 equally among “the group”. Most of these tasks are assigned during the meetings
 that will take place once a week. Some tasks are assigned over a longer period
 of time. These are discussed hereafter.</p>
@@ -157,12 +157,12 @@ project” going. Subtasks contain but are not limited to:</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Holding people responcible if they don’t complete there work
-(intime).</p>
+</span></span>Holding people responsible if they don’t complete their work (in
+time).</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Writing a agenda for each meeting.</p>
+</span></span>Writing an agenda for each meeting.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -170,11 +170,11 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Maintaining order in the documents on githup and dropbox.</p>
+</span></span>Maintaining order in the documents on getup and drobox.</p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Keeping track of the penalty system discribed later in this
+</span></span>Keeping track of the penalty system described later in this
 document.</p>
 
 <p class=MsoNormal>The task of “project leader” has been assigned to “Wout
@@ -182,8 +182,8 @@ Kanters”.</p>
 
 <h2>Material manager</h2>
 
-<p class=MsoNormal>The task of the material manager is to manage all incomming
-and outgoing matirials of the project. Subtasks contain but are not limited to:</p>
+<p class=MsoNormal>The task of the material manager is to manage all incoming
+and outgoing materials of the project. Subtasks contain but are not limited to:</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -211,11 +211,11 @@ Widlak”</p>
 <h2>Notulist</h2>
 
 <p class=MsoNormal>The task of notulist is to take notes of the meetings and to
-add them to Github on the notulen page.</p>
+add them to GitHub on the notulen page.</p>
 
-<p class=MsoNormal>The task of notulist will roulate through the group
-according to a scegual made by project leader. Project leader is excused from
-beeing notulist due to other dutys durring the meeting.</p>
+<p class=MsoNormal>The task of notulist will rotate through the group according
+to a sequel made by project leader. Project leader is excused from being
+notulist due to other duty’s during the meeting.</p>
 
 <span style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
 clear=all style='page-break-before:always'>
@@ -225,50 +225,50 @@ clear=all style='page-break-before:always'>
 
 <h2>Attendance</h2>
 
-<p class=MsoNormal>“the group” will attend the project everi wednessday from
-8:45 to 16:55 with exception of holidays or a different agreement  has been
-made with the entire group. if an agreement was made to come on a different day
-aswel both days are mandatory attendance. Failing to attend within a margin of
-7 minuts will result in a penalty point, unless there is a good reason (car
-accident, hospitalized, dead ect.). (Penalty points are described later in this
+<p class=MsoNormal>“the group” will attend the project every Wednesday from
+8:45 to 16:55 with exception of holidays or a different agreement has been made
+with the entire group. if an agreement was made to come on a different day as
+well both days are mandatory attendance. Failing to attend within a margin of 7
+minutes will result in a penalty point, unless there is a good reason (car
+accident, hospitalized, dead etc.). (Penalty points are described later in this
 document.)</p>
 
 <h2>Delivering work</h2>
 
 <p class=MsoNormal>During meetings individual members of “the group” can get a
-certain task. This task should be finished and published online on github or
-dropbox before the agreedupon deadline. If no deadline was discussed it is to
-be assumed to be the next following wednessday before 8:45 after reciving the
-assignment. If member noticise they cannot complete the task in time they will
+certain task. This task should be finished and published online on GitHub or drobox
+before the agreed upon deadline. If no deadline was discussed it is to be
+assumed to be the next following Wednesday before 8:45 after receiving the
+assignment. If member notices they cannot complete the task in time they will
 have to notify “the group” two days before the deadline. failing to notify or
 deliver will result in a penalty point. (Penalty points are described later in
 this document.)</p>
 
 <h2>Communication</h2>
 
-<p class=MsoNormal>All communication is done through github or watsapp. If you
+<p class=MsoNormal>All communication is done through GitHub or WhatsApp. If you
 have a note for a specific task this can be written in the task board comments
-of github. All other communication including deadline delay requests and
-assistance requests will be done over watsapp. </p>
+of GitHub. All other communication including deadline delay requests and
+assistance requests will be done over WhatsApp. </p>
 
-<h2>Github</h2>
+<h2>GitHub</h2>
 
-<p class=MsoNormal>Each group member is personally responcible for moving their
-task across the issue board. A new task will be in the “new issues” collum. If
-a task has been started it should moved to the “in progress” collum when the
-task is partially finished it  should be moved to the “in progress 50%” collum.
-When a review or help is needed the task should move to the “review/qa” collum.
+<p class=MsoNormal>Each group member is personally responsible for moving their
+task across the issue board. A new task will be in the “new issues” column. If
+a task has been started it should moved to the “in progress” column when the
+task is partially finished it should be moved to the “in progress 50%” column.
+When a review or help is needed the task should move to the “review/qa” column.
 Including comments as of what should be reviewed or what the question is. Tasks
-can only be placed in the “done” collum after other members reviewed the task.</p>
+can only be placed in the “done” column after other members reviewed the task.</p>
 
 <h2>Dropbox</h2>
 
-<p class=MsoNormal>Dropbox is mainly for documents that cannot be placed on
-github like solidworks drawings, pdfs or movies.</p>
+<p class=MsoNormal>Dropbox is mainly for documents that cannot be placed on GitHub
+like solid works drawings, pdfs or movies.</p>
 
 <h2>Penalty system</h2>
 
-<p class=MsoNormal>to ensure “the group” follows the contract, a penaly system
+<p class=MsoNormal>to ensure “the group” follows the contract, a penalty system
 will be implemented of 4 stages</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
@@ -287,20 +287,20 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span>Out</p>
 
-<p class=MsoNormal>Each member of “the group” starts in the “green” stage. after
-reciving 2 penalty points the member will advance to the “yellow” stage, a
-warning stage, no major concequences yet. After another 3 points ( 5 total) the
-member will advance to the “red” stage. once in the “red” stage “the group”
-member voluntarily gives up 2 points from his grade to be devided among the
+<p class=MsoNormal>Each member of “the group” starts in the “green” stage.
+after receiving 2 penalty points the member will advance to the “yellow” stage,
+a warning stage, no major consequences yet. After another 3 points (5 total)
+the member will advance to the “red” stage. once in the “red” stage “the group”
+member voluntarily gives up 2 points from his grade to be divided among the
 other “group” members. After another 4 penalty points (9 total) “the group”
 member get’s in the “out” stage. at this stage the group member will
-voluntarily take a 1 for his grade. The rest of his points will be devided
-among the team. These points will remain untill the end of the semester. Penalty
-points wil be given in conjuction with “the guide” for failing attendance, failing
-to deliver work, or beeing a general nucance to “the group”.</p>
+voluntarily take a 1 for his grade. The rest of his points will be divided
+among the team. These points will remain until the end of the semester. Penalty
+points will be given in conjunction with “the guide” for failing attendance,
+failing to deliver work, or being a general nuance to “the group”.</p>
 
 <p class=MsoNormal>Point can be subtracted if in agreement with “the group” by
-having “the group” member take extra work. Failing to diliver this extra work
+having “the group” member take extra work. Failing to deliver this extra work
 will also be given a penalty point.</p>
 
 <h2>Signed</h2>
@@ -320,35 +320,35 @@ Candel</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal>Job van Hoof                                                                                      Rick
-Hummelink</p>
+<p class=MsoNormal><span lang=NL>Job van Hoof                                                                                      Rick
+Hummelink</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>________________________________                                 ________________________________</p>
+<p class=MsoNormal><span lang=NL>________________________________                                 ________________________________</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>Wout Kanters                                                                                    Nick
-Matthijsse</p>
+<p class=MsoNormal><span lang=NL>Wout Kanters                                                                                    Nick
+Matthijsse</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>________________________________                                 ________________________________</p>
+<p class=MsoNormal><span lang=NL>________________________________                                 ________________________________</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=NL>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=NL>Daan Widlak                                                                                       Michiel
 van Osch</span></p>
