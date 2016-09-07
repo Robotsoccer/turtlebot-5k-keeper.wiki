@@ -1,3 +1,6 @@
+##Goal
+![](https://github.com/Robotsoccer/turtlebot-5k-keeper/blob/master/Goal_komt_dat_schot.PNG)
+
 ##The Ball
 * spherical,
 * made of leather or other suitable material,
