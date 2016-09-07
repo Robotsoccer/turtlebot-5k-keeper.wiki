@@ -39,3 +39,5 @@ not considered to be ”regaining the ball”.
 
 8. End game Penalty shootouts is 5 penalty’s, shooter has to move towards goal with the ball and has to shoot before penalty area is reached. Goal keeper has free play inside its goal area. Goal has to be made within 30 seconds. If goal keeper touches the ball, nobody can touch the ball anymore. If goal keeper leaves goal area shot will be repeated, if it happens again goal will be awarded. Can only shoot once.
 Same rules stand when an in-game penalty has to be performed.
+
+9. The goal keeper himself can do whatever he likes to do in the field, but you have to keep in mind that whenever the attacker gets a shooting chance on a goal where the goal keeper is missing, that it will be a goal most likely. But there are no rules written for the goal keeper having to stay inside its goal area.
